@@ -13,6 +13,7 @@ print("Baixando dados da API da SteamSpy...")
 resposta = requests.get(url)
 
 if resposta.status_code == 200:
+    
     dados_brutos = resposta.json()
     
     # Salvando a cópia dos dados originais (exigência do entregável)
